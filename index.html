@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11151c">
+  <meta name="description" content="Справочник цивилизаций и трекер партий Civilization V для Арсюши и Никитки.">
+  <title>Civilization V — трекер партий</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">V</span><span>Civilization <b>V</b><small>TRACKER</small></span></a>
+    <div class="sync-status" id="sync-status" role="status">Локальный режим · синхронизация не настроена</div>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">ХРОНИКА ВАШИХ ПОХОДОВ</p>
+      <h1>История создаётся<br><em>победителями.</em></h1>
+      <p class="hero-copy">Цивилизации, партии и статистика двух игроков в одном месте.</p>
+      <div class="player-strip">
+        <div><span class="player-dot gold"></span><b>Арсюша</b><small id="ars-total">0 партий</small></div>
+        <div><span class="player-dot blue"></span><b>Никитка</b><small id="nik-total">0 партий</small></div>
+      </div>
+    </section>
+    <nav class="tabs" aria-label="Разделы">
+      <button class="tab active" data-tab="civilizations">Цивилизации</button>
+      <button class="tab" data-tab="history">История партий</button>
+      <button class="tab" data-tab="statistics">Статистика</button>
+    </nav>
+    <section class="panel active" id="panel-civilizations">
+      <div class="section-head"><div><p class="eyebrow">ЭНЦИКЛОПЕДИЯ</p><h2>Цивилизации</h2></div><span class="count" id="civ-count">0 / 43</span></div>
+      <div class="toolbar"><input id="civ-search" type="search" placeholder="Найти цивилизацию или лидера…" aria-label="Поиск цивилизаций"><select id="civ-player" aria-label="Показать доступность для"><option value="all">Доступность: все</option><option value="Арсюша">Для Арсюши</option><option value="Никитка">Для Никитки</option></select><select id="civ-filter" aria-label="Фильтр доступности"><option value="all">Все статусы</option><option value="available">Доступные</option><option value="locked">Заблокированные</option></select></div>
+      <div class="civ-grid" id="civilization-grid"><div class="empty-state"><span class="empty-icon">✦</span><h3>Справочник готовится</h3><p>Сюда будут добавлены все 43 цивилизации с проверенными русскими названиями, лидерами, способностями и уникальными элементами. Непроверенные игровые сведения не подменяются догадками.</p></div></div>
+    </section>
+    <section class="panel" id="panel-history">
+      <div class="section-head"><div><p class="eyebrow">ЛЕТОПИСЬ</p><h2>История партий</h2></div><button class="primary-button" id="add-game">＋ Добавить партию</button></div>
+      <div class="toolbar"><select id="history-player"><option value="all">Все игроки</option><option>Арсюша</option><option>Никитка</option></select><select id="history-result"><option value="all">Любой результат</option><option value="win">Победа</option><option value="loss">Поражение</option></select><input id="history-search" type="search" placeholder="Поиск по цивилизации или заметке…"></div>
+      <div id="history-list" class="history-list"><div class="empty-state compact"><h3>Партий пока нет</h3><p>Добавьте первую запись, чтобы начать вести статистику.</p></div></div>
+    </section>
+    <section class="panel" id="panel-statistics">
+      <div class="section-head"><div><p class="eyebrow">РЕЗУЛЬТАТЫ</p><h2>Статистика</h2></div></div>
+      <div class="stats-grid" id="stats-grid"></div>
+    </section>
+    <footer><span>CIVILIZATION V TRACKER</span><span>Личная хроника Арсюши и Никитки</span></footer>
+  </main>
+  <dialog id="game-dialog">
+    <form method="dialog" id="game-form">
+      <div class="dialog-head"><div><p class="eyebrow">НОВАЯ ЗАПИСЬ</p><h2>Добавить партию</h2></div><button class="icon-button" value="cancel" aria-label="Закрыть">×</button></div>
+      <label>Дата<input type="date" name="date" required></label>
+      <label>Игрок<select name="player" required><option>Арсюша</option><option>Никитка</option></select></label>
+      <label>Цивилизация<select name="civilizationId" required id="game-civilization"><option value="">Справочник ещё не загружен</option></select></label>
+      <label>Результат<select name="result" required><option value="win">Победа</option><option value="loss">Поражение</option></select></label>
+      <label>Тип победы <span class="muted">(необязательно)</span><input name="victoryType" placeholder="Например, научная"></label>
+      <label>Заметка <span class="muted">(необязательно)</span><textarea name="note" rows="3"></textarea></label>
+      <p class="form-note">На этом этапе записи существуют только в текущей вкладке. Синхронизация с Excel будет включена после настройки безопасной авторизации GitHub.</p>
+      <div class="dialog-actions"><button class="secondary-button" value="cancel">Отмена</button><button class="primary-button" id="save-game" type="submit">Сохранить черновик</button></div>
+    </form>
+  </dialog>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
