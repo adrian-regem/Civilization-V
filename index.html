@@ -8,15 +8,15 @@
 <body>
 <header class="topbar"><a class="brand" href="./"><span class="brand-mark">V</span><span>Civilization <b>V</b></span></a></header>
 <main class="shell">
-<nav class="tabs" aria-label="Разделы"><button class="tab active" data-tab="civilizations">Цивилизации</button><button class="tab" data-tab="history">История партий</button></nav>
+<nav class="tabs" aria-label="Разделы"><button class="tab active" data-tab="civilizations">Цивилизации</button><button class="tab" data-tab="history">Статистика</button></nav>
 <section class="panel active" id="panel-civilizations">
 <div class="toolbar"><input id="civ-search" type="search" placeholder="Поиск цивилизации или лидера" aria-label="Поиск"><select id="civ-filter" aria-label="Фильтр"><option value="all">Все цивилизации</option><option value="available">Доступные</option><option value="locked">Заблокированные</option></select></div>
 <div class="civ-grid" id="civilization-grid"></div>
 </section>
 <section class="panel" id="panel-history">
 <div class="history-summary" id="history-summary"></div>
-<div class="section-head"><h2>История партий</h2><button class="primary-button" id="add-game">＋ Добавить партию</button></div>
-<div class="history-table-wrap"><table class="history-table"><thead><tr><th>Дата</th><th>Цивилизация Арсюши</th><th>Цивилизация Никитки</th><th>Итог</th><th></th></tr></thead><tbody id="history-list"></tbody></table></div>
+<div class="section-head"><h2>Статистика</h2><button class="primary-button" id="add-game">＋ Добавить партию</button></div>
+<h3 class="history-subtitle">История партий</h3><div class="history-table-wrap"><table class="history-table"><thead><tr><th>Дата</th><th>Цивилизация Арсюши</th><th>Цивилизация Никитки</th><th>Итог</th><th></th></tr></thead><tbody id="history-list"></tbody></table></div>
 <div id="history-empty" class="empty-state compact" hidden>Партий пока нет.</div>
 </section>
 <footer>Civilization V · История партий Арсюши и Никитки</footer>
