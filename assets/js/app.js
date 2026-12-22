@@ -4,7 +4,7 @@ const state={civilizations:[],games:JSON.parse(localStorage.getItem("civ5-games"
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function tab(name){document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.tab===name));document.querySelectorAll(".panel").forEach(x=>x.classList.toggle("active",x.id==="panel-"+name));}
 document.querySelectorAll(".tab").forEach(x=>x.addEventListener("click",()=>tab(x.dataset.tab)));
-function locked(id){return state.games.some(g=>g.winner!=="ИИ"&&(g.arsCiv===id||g.nikCiv===id));}
+function locked(id){return state.games.some(g=>(g.winner==="Арсюша"&&g.arsCiv===id)||(g.winner==="Никитка"&&g.nikCiv===id));}
 function renderCivs(){
  const q=$("#civ-search").value.trim().toLocaleLowerCase("ru"),f=$("#civ-filter").value;
  const list=state.civilizations.filter(c=>(!q||[c.nameRu,c.leaderRu].join(" ").toLocaleLowerCase("ru").includes(q))&&(f==="all"||(f==="locked"?locked(c.id):!locked(c.id))));
@@ -24,7 +24,7 @@ function persist(){localStorage.setItem("civ5-games",JSON.stringify(state.games)
 function render(){renderCivs();renderHistory();}
 function fillSelects(){for(const id of ["#ars-civ","#nik-civ"]){$(id).innerHTML=state.civilizations.map(c=>`<option value="${esc(c.id)}">${esc(c.nameRu)}</option>`).join("");}}
 $("#add-game").addEventListener("click",()=>{$("#game-form").reset();$("#game-form").elements.date.value=new Date().toISOString().slice(0,10);$("#game-dialog").showModal();});
-$("#game-form").addEventListener("submit",e=>{e.preventDefault();const g=Object.fromEntries(new FormData(e.currentTarget));if(g.arsCiv===g.nikCiv){alert("В одной партии нельзя выбрать одну цивилизацию обоим игрокам.");return;}g.id=crypto.randomUUID();state.games.push(g);persist();$("#game-dialog").close();render();});
+$("#game-form").addEventListener("submit",e=>{e.preventDefault();const g=Object.fromEntries(new FormData(e.currentTarget));const error=$("#game-error");if(g.arsCiv===g.nikCiv){error.textContent="Выберите разные цивилизации для игроков.";return;}error.textContent="";g.id=crypto.randomUUID();state.games.push(g);persist();$("#game-dialog").close();render();});
 $("#cancel-dialog").addEventListener("click",()=>$("#game-dialog").close());$("#close-dialog").addEventListener("click",()=>$("#game-dialog").close());$("#close-unique").addEventListener("click",()=>$("#unique-dialog").close());
 $("#civ-search").addEventListener("input",renderCivs);$("#civ-filter").addEventListener("change",renderCivs);
 async function init(){try{const r=await fetch("./data/civilizations.json");if(!r.ok)throw Error(r.status);const d=await r.json();state.civilizations=d.civilizations||[];fillSelects();render();}catch(e){$("#civilization-grid").innerHTML='<div class="empty-state">Не удалось загрузить справочник цивилизаций.</div>';console.error(e);}}
