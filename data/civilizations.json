@@ -1,1 +1,1345 @@
-[]
+{
+  "version": 1,
+  "game": "Sid Meier's Civilization V",
+  "expansions": [
+    "Gods & Kings",
+    "Brave New World"
+  ],
+  "civilizationCount": 43,
+  "notice": "Черновой справочник. Названия способностей и уникальных элементов приведены на английском, описания по-русски. Перед финальным статусом требуется сверка русских игровых строк и типов уникальных объектов. Изображения не добавлены без проверки источника и лицензии.",
+  "civilizations": [
+    {
+      "id": "america",
+      "nameRu": "Америка",
+      "nameEn": "America",
+      "leaderRu": "Джордж Вашингтон",
+      "ability": {
+        "nameEn": "Manifest Destiny",
+        "descriptionRu": "Сухопутные юниты дешевле покупать; обзор увеличен."
+      },
+      "uniques": [
+        {
+          "id": "america-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Minuteman",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "america-unique-b",
+          "kind": "unique-element",
+          "nameEn": "B-17",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "arabia",
+      "nameRu": "Аравия",
+      "nameEn": "Arabia",
+      "leaderRu": "Харун ар-Рашид",
+      "ability": {
+        "nameEn": "Ships of the Desert",
+        "descriptionRu": "Караваны имеют увеличенную дальность и доход; нефть добывается в большем количестве."
+      },
+      "uniques": [
+        {
+          "id": "arabia-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Camel Archer",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "arabia-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Bazaar",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "aztec",
+      "nameRu": "Ацтеки",
+      "nameEn": "Aztecs",
+      "leaderRu": "Монтесума",
+      "ability": {
+        "nameEn": "Sacrificial Captives",
+        "descriptionRu": "Победа над вражескими юнитами приносит культуру."
+      },
+      "uniques": [
+        {
+          "id": "aztec-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Jaguar",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "aztec-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Floating Gardens",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "nameRu": "Китай",
+      "nameEn": "China",
+      "leaderRu": "У Цзэтянь",
+      "ability": {
+        "nameEn": "Art of War",
+        "descriptionRu": "Великие генералы эффективнее; боевые бонусы китайских войск усилены."
+      },
+      "uniques": [
+        {
+          "id": "china-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Chu-Ko-Nu",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "china-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Paper Maker",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "nameRu": "Египет",
+      "nameEn": "Egypt",
+      "leaderRu": "Рамсес II",
+      "ability": {
+        "nameEn": "Monument Builders",
+        "descriptionRu": "Строительство чудес ускорено."
+      },
+      "uniques": [
+        {
+          "id": "egypt-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "War Chariot",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "egypt-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Burial Tomb",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "england",
+      "nameRu": "Англия",
+      "nameEn": "England",
+      "leaderRu": "Елизавета I",
+      "ability": {
+        "nameEn": "Sun Never Sets",
+        "descriptionRu": "Морские юниты быстрее; Англия получает дополнительного шпиона."
+      },
+      "uniques": [
+        {
+          "id": "england-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Longbowman",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "england-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Ship of the Line",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "france",
+      "nameRu": "Франция",
+      "nameEn": "France",
+      "leaderRu": "Наполеон",
+      "ability": {
+        "nameEn": "Ancien Régime / City of Light",
+        "descriptionRu": "В Gods & Kings бонус к культуре до индустриальной эпохи; в Brave New World бонус к туризму в столице."
+      },
+      "uniques": [
+        {
+          "id": "france-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Musketeer",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "france-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Château",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "germany",
+      "nameRu": "Германия",
+      "nameEn": "Germany",
+      "leaderRu": "Отто фон Бисмарк",
+      "ability": {
+        "nameEn": "Furor Teutonicus",
+        "descriptionRu": "Победа над варварским лагерем может дать бесплатный юнит; содержание сухопутных юнитов дешевле."
+      },
+      "uniques": [
+        {
+          "id": "germany-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Landsknecht",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "germany-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Panzer",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "greece",
+      "nameRu": "Греция",
+      "nameEn": "Greece",
+      "leaderRu": "Александр",
+      "ability": {
+        "nameEn": "Hellenic League",
+        "descriptionRu": "Влияние на города-государства снижается медленнее и восстанавливается быстрее."
+      },
+      "uniques": [
+        {
+          "id": "greece-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Hoplite",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "greece-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Companion Cavalry",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "nameRu": "Индия",
+      "nameEn": "India",
+      "leaderRu": "Ганди",
+      "ability": {
+        "nameEn": "Population Growth",
+        "descriptionRu": "Недовольство от числа городов выше, от населения ниже."
+      },
+      "uniques": [
+        {
+          "id": "india-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "War Elephant",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "india-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Mughal Fort",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "iroquois",
+      "nameRu": "Ирокезы",
+      "nameEn": "Iroquois",
+      "leaderRu": "Хиавата",
+      "ability": {
+        "nameEn": "The Great Warpath",
+        "descriptionRu": "Леса и джунгли на своей территории работают как дороги."
+      },
+      "uniques": [
+        {
+          "id": "iroquois-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Mohawk Warrior",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "iroquois-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Longhouse",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "japan",
+      "nameRu": "Япония",
+      "nameEn": "Japan",
+      "leaderRu": "Ода Нобунага",
+      "ability": {
+        "nameEn": "Bushido",
+        "descriptionRu": "Юниты сохраняют полную боевую эффективность при неполном здоровье; рыба и атоллы дают культуру."
+      },
+      "uniques": [
+        {
+          "id": "japan-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Samurai",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "japan-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Zero",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "ottoman",
+      "nameRu": "Османы",
+      "nameEn": "Ottomans",
+      "leaderRu": "Сулейман",
+      "ability": {
+        "nameEn": "Barbary Corsairs",
+        "descriptionRu": "Морские юниты могут захватывать побеждённые корабли; содержание флота дешевле."
+      },
+      "uniques": [
+        {
+          "id": "ottoman-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Janissary",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "ottoman-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Sipahi",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "persia",
+      "nameRu": "Персия",
+      "nameEn": "Persia",
+      "leaderRu": "Дарий I",
+      "ability": {
+        "nameEn": "Achaemenid Legacy",
+        "descriptionRu": "Золотой век длится дольше; в его период юниты быстрее передвигаются и сильнее в бою."
+      },
+      "uniques": [
+        {
+          "id": "persia-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Immortal",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "persia-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Satrap's Court",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "rome",
+      "nameRu": "Рим",
+      "nameEn": "Rome",
+      "leaderRu": "Август",
+      "ability": {
+        "nameEn": "The Glory of Rome",
+        "descriptionRu": "Здания, уже построенные в столице, быстрее строятся в других городах."
+      },
+      "uniques": [
+        {
+          "id": "rome-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Ballista",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "rome-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Legion",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "russia",
+      "nameRu": "Россия",
+      "nameEn": "Russia",
+      "leaderRu": "Екатерина",
+      "ability": {
+        "nameEn": "Siberian Riches",
+        "descriptionRu": "Стратегические ресурсы дают дополнительное производство; лошади, железо и уран увеличены."
+      },
+      "uniques": [
+        {
+          "id": "russia-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Cossack",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "russia-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Krepost",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "siam",
+      "nameRu": "Сиам",
+      "nameEn": "Siam",
+      "leaderRu": "Рамкхамхаенг",
+      "ability": {
+        "nameEn": "Father Governs Children",
+        "descriptionRu": "Бонусы от городов-государств к еде, культуре и вере увеличены."
+      },
+      "uniques": [
+        {
+          "id": "siam-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Naresuan's Elephant",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "siam-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Wat",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "songhai",
+      "nameRu": "Сонгай",
+      "nameEn": "Songhai",
+      "leaderRu": "Аския",
+      "ability": {
+        "nameEn": "River Warlord",
+        "descriptionRu": "Захват варварских лагерей и городов приносит больше золота; сухопутные корабли ходят по рекам."
+      },
+      "uniques": [
+        {
+          "id": "songhai-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Mandekalu Cavalry",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "songhai-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Mud Pyramid Mosque",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "babylon",
+      "nameRu": "Вавилон",
+      "nameEn": "Babylon",
+      "leaderRu": "Навуходоносор II",
+      "ability": {
+        "nameEn": "Ingenuity",
+        "descriptionRu": "После открытия письменности появляется великий учёный; великие учёные рождаются быстрее."
+      },
+      "uniques": [
+        {
+          "id": "babylon-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Bowman",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "babylon-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Walls of Babylon",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "mongolia",
+      "nameRu": "Монголия",
+      "nameEn": "Mongolia",
+      "leaderRu": "Чингисхан",
+      "ability": {
+        "nameEn": "Mongol Terror",
+        "descriptionRu": "Бонус к бою против городов-государств и их юнитов; конные юниты быстрее."
+      },
+      "uniques": [
+        {
+          "id": "mongolia-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Keshik",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "mongolia-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Khan",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "spain",
+      "nameRu": "Испания",
+      "nameEn": "Spain",
+      "leaderRu": "Изабелла",
+      "ability": {
+        "nameEn": "Seven Cities of Gold",
+        "descriptionRu": "Открытие природного чуда приносит награду; бонусы от природных чудес увеличены."
+      },
+      "uniques": [
+        {
+          "id": "spain-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Conquistador",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "spain-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Tercio",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "inca",
+      "nameRu": "Инки",
+      "nameEn": "Inca",
+      "leaderRu": "Пачакутек",
+      "ability": {
+        "nameEn": "Great Andean Road",
+        "descriptionRu": "Юниты игнорируют штрафы за холмы; содержание дорог в холмах бесплатно."
+      },
+      "uniques": [
+        {
+          "id": "inca-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Slinger",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "inca-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Terrace Farm",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "polynesia",
+      "nameRu": "Полинезия",
+      "nameEn": "Polynesia",
+      "leaderRu": "Камехамеха",
+      "ability": {
+        "nameEn": "Wayfinding",
+        "descriptionRu": "Юниты могут пересекать океан с начала игры; обзор увеличен."
+      },
+      "uniques": [
+        {
+          "id": "polynesia-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Maori Warrior",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "polynesia-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Moai",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "denmark",
+      "nameRu": "Дания",
+      "nameEn": "Denmark",
+      "leaderRu": "Харальд Синезубый",
+      "ability": {
+        "nameEn": "Viking Fury",
+        "descriptionRu": "Сухопутные юниты могут садиться на корабли и высаживаться за одно действие."
+      },
+      "uniques": [
+        {
+          "id": "denmark-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Berserker",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "denmark-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Norwegian Ski Infantry",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "korea",
+      "nameRu": "Корея",
+      "nameEn": "Korea",
+      "leaderRu": "Седжон",
+      "ability": {
+        "nameEn": "Scholars of the Jade Hall",
+        "descriptionRu": "Научные здания и специалисты дают дополнительную науку; строительство научных чудес даёт разовый бонус."
+      },
+      "uniques": [
+        {
+          "id": "korea-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Turtle Ship",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "korea-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Hwach'a",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "carthage",
+      "nameRu": "Карфаген",
+      "nameEn": "Carthage",
+      "leaderRu": "Дидона",
+      "ability": {
+        "nameEn": "Phoenician Heritage",
+        "descriptionRu": "Первый прибрежный город получает бесплатную гавань; после появления великого генерала юниты могут пересекать горы."
+      },
+      "uniques": [
+        {
+          "id": "carthage-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "African Forest Elephant",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "carthage-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Quinquereme",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "huns",
+      "nameRu": "Гунны",
+      "nameEn": "Huns",
+      "leaderRu": "Аттила",
+      "ability": {
+        "nameEn": "Scourge of God",
+        "descriptionRu": "Начинают с животноводством и улучшением пастбищ; города получают названия других цивилизаций."
+      },
+      "uniques": [
+        {
+          "id": "huns-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Horse Archer",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "huns-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Battering Ram",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "netherlands",
+      "nameRu": "Нидерланды",
+      "nameEn": "Netherlands",
+      "leaderRu": "Вильгельм Оранский",
+      "ability": {
+        "nameEn": "Dutch East India Company",
+        "descriptionRu": "Сохраняют часть счастья от роскошных ресурсов, проданных последней копией."
+      },
+      "uniques": [
+        {
+          "id": "netherlands-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Sea Beggar",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "netherlands-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Polder",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "celts",
+      "nameRu": "Кельты",
+      "nameEn": "Celts",
+      "leaderRu": "Боудикка",
+      "ability": {
+        "nameEn": "Druidic Lore",
+        "descriptionRu": "Города рядом с необработанными лесами получают веру; больше лесов даёт больше веры."
+      },
+      "uniques": [
+        {
+          "id": "celts-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Pictish Warrior",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "celts-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Ceilidh Hall",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "maya",
+      "nameRu": "Майя",
+      "nameEn": "Maya",
+      "leaderRu": "Пакаль",
+      "ability": {
+        "nameEn": "The Long Count",
+        "descriptionRu": "После открытия теологии получают великих людей по календарному циклу."
+      },
+      "uniques": [
+        {
+          "id": "maya-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Atlatlist",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "maya-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Pyramid",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "austria",
+      "nameRu": "Австрия",
+      "nameEn": "Austria",
+      "leaderRu": "Мария Терезия",
+      "ability": {
+        "nameEn": "Diplomatic Marriage",
+        "descriptionRu": "Можно присоединять города-государства за золото при выполнении условий союза."
+      },
+      "uniques": [
+        {
+          "id": "austria-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Hussar",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "austria-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Coffee House",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "byzantium",
+      "nameRu": "Византия",
+      "nameEn": "Byzantium",
+      "leaderRu": "Феодора",
+      "ability": {
+        "nameEn": "Patriarchate of Constantinople",
+        "descriptionRu": "Получают дополнительный выбор верования при основании религии."
+      },
+      "uniques": [
+        {
+          "id": "byzantium-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Cataphract",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "byzantium-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Dromon",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "ethiopia",
+      "nameRu": "Эфиопия",
+      "nameEn": "Ethiopia",
+      "leaderRu": "Хайле Селассие",
+      "ability": {
+        "nameEn": "Spirit of Adwa",
+        "descriptionRu": "Бонус к бою против цивилизаций с большим числом городов."
+      },
+      "uniques": [
+        {
+          "id": "ethiopia-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Mehal Sefari",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "ethiopia-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Stele",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "sweden",
+      "nameRu": "Швеция",
+      "nameEn": "Sweden",
+      "leaderRu": "Густав II Адольф",
+      "ability": {
+        "nameEn": "Nobel Prize",
+        "descriptionRu": "Дружба с городами-государствами даёт очки великих людей; можно дарить великих людей для роста влияния."
+      },
+      "uniques": [
+        {
+          "id": "sweden-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Hakkapeliitta",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "sweden-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Carolean",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "assyria",
+      "nameRu": "Ассирия",
+      "nameEn": "Assyria",
+      "leaderRu": "Ашшурбанапал",
+      "ability": {
+        "nameEn": "Treasures of Nineveh",
+        "descriptionRu": "Захват вражеского города даёт бесплатную технологию, уже изученную его владельцем."
+      },
+      "uniques": [
+        {
+          "id": "assyria-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Siege Tower",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "assyria-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Royal Library",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "brazil",
+      "nameRu": "Бразилия",
+      "nameEn": "Brazil",
+      "leaderRu": "Педру II",
+      "ability": {
+        "nameEn": "Carnival",
+        "descriptionRu": "Во время золотого века туризм увеличен; великие писатели, художники и музыканты рождаются быстрее."
+      },
+      "uniques": [
+        {
+          "id": "brazil-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Pracinha",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "brazil-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Brazilwood Camp",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "indonesia",
+      "nameRu": "Индонезия",
+      "nameEn": "Indonesia",
+      "leaderRu": "Гаджа Мада",
+      "ability": {
+        "nameEn": "Spice Islanders",
+        "descriptionRu": "Первые три города на других континентах получают уникальные роскошные ресурсы."
+      },
+      "uniques": [
+        {
+          "id": "indonesia-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Kris Swordsman",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "indonesia-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Candi",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "morocco",
+      "nameRu": "Марокко",
+      "nameEn": "Morocco",
+      "leaderRu": "Ахмад аль-Мансур",
+      "ability": {
+        "nameEn": "Gateway to Africa",
+        "descriptionRu": "Торговые пути приносят дополнительное золото и культуру; международные торговые пути к Марокко дают партнёру золото."
+      },
+      "uniques": [
+        {
+          "id": "morocco-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Berber Cavalry",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "morocco-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Kasbah",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "poland",
+      "nameRu": "Польша",
+      "nameEn": "Poland",
+      "leaderRu": "Казимир III",
+      "ability": {
+        "nameEn": "Solidarity",
+        "descriptionRu": "Получают бесплатную социальную политику при переходе в каждую новую эпоху."
+      },
+      "uniques": [
+        {
+          "id": "poland-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Winged Hussar",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "poland-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Ducal Stable",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "portugal",
+      "nameRu": "Португалия",
+      "nameEn": "Portugal",
+      "leaderRu": "Мария I",
+      "ability": {
+        "nameEn": "Mare Clausum",
+        "descriptionRu": "Торговые пути с городами-государствами дают Португалии дополнительные ресурсы и золото."
+      },
+      "uniques": [
+        {
+          "id": "portugal-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Nau",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "portugal-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Feitoria",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "shoshone",
+      "nameRu": "Шошоны",
+      "nameEn": "Shoshone",
+      "leaderRu": "Покаттелло",
+      "ability": {
+        "nameEn": "Great Expanse",
+        "descriptionRu": "Основанные города получают дополнительные клетки; при исследовании руин выбирают награду из расширенного набора."
+      },
+      "uniques": [
+        {
+          "id": "shoshone-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Pathfinder",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "shoshone-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Comanche Riders",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "venice",
+      "nameRu": "Венеция",
+      "nameEn": "Venice",
+      "leaderRu": "Энрико Дандоло",
+      "ability": {
+        "nameEn": "Serenissima",
+        "descriptionRu": "Не могут создавать поселенцев; получают двойное число торговых путей и могут присоединять города-государства торговцами Венеции."
+      },
+      "uniques": [
+        {
+          "id": "venice-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Merchant of Venice",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "venice-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Great Galleass",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    },
+    {
+      "id": "zulu",
+      "nameRu": "Зулусы",
+      "nameEn": "Zulu",
+      "leaderRu": "Шака",
+      "ability": {
+        "nameEn": "Iklwa",
+        "descriptionRu": "Стоимость содержания юнитов ближнего боя снижена; обучение таких юнитов быстрее."
+      },
+      "uniques": [
+        {
+          "id": "zulu-unique-a",
+          "kind": "unique-unit",
+          "nameEn": "Impi",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Сверьте характеристики и заменяемый юнит с русской локализацией игры."
+        },
+        {
+          "id": "zulu-unique-b",
+          "kind": "unique-element",
+          "nameEn": "Ikanda",
+          "descriptionRu": "Уникальный игровой элемент цивилизации. Тип и точные характеристики требуют сверки с русской локализацией игры."
+        }
+      ],
+      "verification": "draft-needs-game-localization-check",
+      "sources": [
+        {
+          "title": "Civilization Wiki: Civilizations (Civ5)",
+          "url": "https://civilization.fandom.com/wiki/Civilizations_(Civ5)"
+        }
+      ]
+    }
+  ]
+}
