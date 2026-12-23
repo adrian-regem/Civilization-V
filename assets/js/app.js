@@ -16,7 +16,7 @@ function renderCivs(){
  $("#civilization-grid").innerHTML=list.map(c=>{
   const iconName=(c.icon||"").trim();
   const candidates=[iconName,iconName?iconName+".webp":"",civImageAliases[c.nameRu],c.nameRu+".webp"].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i);
-  return '<article class="civ-card"><div class="civ-card-top"><img class="civ-emblem" src="./data/civ/'+encodeURIComponent(candidates[0])+'" data-candidates="'+esc(JSON.stringify(candidates))+'" data-index="0" alt="'+esc(c.nameRu)+'" loading="lazy" onerror="const a=JSON.parse(this.dataset.candidates);let i=Number(this.dataset.index)+1;if(i<a.length){this.dataset.index=i;this.src=\'./data/civ/\'+encodeURIComponent(a[i])}else{this.hidden=true}"><div><h3>'+esc(c.nameRu)+'</h3><p>'+esc(c.leaderRu)+'</p></div></div><div class="civ-ability"><p>'+esc(c.abilityText)+'</p></div><div class="civ-uniques">'+c.uniques.map((u,i)=>u.name?'<a class="unique-chip" data-kind="'+uniqueKind(c,i)+'" href="'+esc(u.url)+'" target="_blank" rel="noopener noreferrer">'+esc(u.name)+'</a>':"").join("")+'</div><div class="civ-status '+(locked(c.id)?"locked":"available")+'">'+(locked(c.id)?"Заблокирована":"Доступна")+'</div></article>';
+  return '<article class="civ-card"><div class="civ-card-top"><img class="civ-emblem" src="./data/civ/'+encodeURIComponent(candidates[0])+'" data-candidates="'+esc(JSON.stringify(candidates))+'" data-index="0" alt="'+esc(c.nameRu)+'" loading="lazy" onerror="const a=JSON.parse(this.dataset.candidates);let i=Number(this.dataset.index)+1;if(i<a.length){this.dataset.index=i;this.src=\'./data/civ/\'+encodeURIComponent(a[i])}else{this.hidden=true}"><div><h3>'+esc(c.nameRu)+'</h3><p>'+esc(c.leaderRu)+'</p></div></div><div class="civ-ability"><p>'+esc(c.abilityText)+'</p></div><div class="civ-uniques">'+c.uniques.map((u,i)=>u.name?'<a class="unique-chip" data-kind="'+uniqueKind(c,i)+'" href="'+esc(u.url)+'" target="_blank" rel="noopener noreferrer">'+esc(u.name)+'</a>':"").join("")+'</div><div class="civ-status '+(locked(c.id)?"locked":"available")+'">'+(locked(c.id)?"Недоступна":"Доступна")+'</div></article>';
  }).join("");
 }
 function name(id){return state.civilizations.find(c=>c.id===id)?.nameRu||id}
@@ -26,15 +26,10 @@ function renderHistory(){
  const s=stats();$("#history-summary").innerHTML=s.map(x=>`<div class="summary-card"><b>${x.p}</b><span>Побед: ${x.wins}</span><span>Поражений: ${x.losses}</span></div>`).join("")+`<div class="summary-card"><b>Общий счёт</b><span>Всего партий: ${state.games.length}</span><span>Побед: ${totalWonCountries()}/34</span></div>`;
  const rows=[...state.games].sort((a,b)=>(Number(b.gameNo)||0)-(Number(a.gameNo)||0));
  $("#history-list").innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?"Победа ИИ":g.winner?"Победа "+esc(g.winner):"—"}</td><td><button class="delete-game" data-id="${esc(g.id)}" aria-label="Удалить партию">×</button></td></tr>`).join("");
- $("#history-empty").hidden=rows.length>0;
  document.querySelectorAll(".delete-game").forEach(b=>b.addEventListener("click",()=>{state.games=state.games.filter(g=>g.id!==b.dataset.id);render();}));
 }
-function persist(){}
 function render(){renderCivs();renderHistory();}
 function fillSelects(){for(const id of ["#ars-civ","#nik-civ"]){$(id).innerHTML=state.civilizations.map(c=>`<option value="${esc(c.id)}">${esc(c.nameRu)}</option>`).join("");}}
-$("#add-game").addEventListener("click",()=>{$("#game-form").reset();$("#game-form").elements.date.value=new Date().toISOString().slice(0,7);$("#game-form").elements.dateMode.value="month";$("#date-month-label").hidden=false;$("#game-dialog").showModal();});
-$("#game-form").addEventListener("submit",e=>{e.preventDefault();const g=Object.fromEntries(new FormData(e.currentTarget));const error=$("#game-error");if(g.dateMode==="unknown")g.date="";delete g.dateMode;if(g.arsCiv===g.nikCiv){error.textContent="Выберите разные цивилизации для игроков.";return;}if(locked(g.arsCiv)||locked(g.nikCiv)){error.textContent="Одна из выбранных цивилизаций уже заблокирована после победы.";return;}error.textContent="";g.id=crypto.randomUUID();g.gameNo=Math.max(0,...state.games.map(x=>Number(x.gameNo)||0))+1;state.games.push(g);$("#game-dialog").close();render();});
-$("#game-form").elements.dateMode.addEventListener("change",e=>{$("#date-month-label").hidden=e.target.value==="unknown";});$("#cancel-dialog").addEventListener("click",()=>$("#game-dialog").close());$("#close-dialog").addEventListener("click",()=>$("#game-dialog").close());
 $("#civ-search").addEventListener("input",renderCivs);$("#civ-filter").addEventListener("change",renderCivs);
 async function readWorkbook(path){
  const response=await fetch(path);
