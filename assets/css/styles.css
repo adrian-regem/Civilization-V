@@ -35,3 +35,24 @@
 .history-civ img{display:block;vertical-align:initial;margin:0 auto 5px}
 .history-civ span{display:block;vertical-align:initial;text-align:left}
 @media(max-width:650px){.shell{padding-left:17px;padding-right:17px}.civ-card-top{gap:8px}.civ-portraits{gap:5px}}
+
+
+/* Финальная компоновка: эмблема рядом с названием, читаемый масштаб */
+.history-civ{white-space:nowrap!important;font-size:16px!important;vertical-align:middle}
+.history-civ img{display:inline-block!important;vertical-align:middle!important;width:34px;height:34px;margin:0 9px 0 0!important}
+.history-civ span{display:inline!important;vertical-align:middle!important;text-align:left}
+.civ-portraits{gap:5px!important}
+.civ-portraits .civ-emblem,.civ-portraits .leader-portrait{width:48px;height:48px;flex:0 0 48px}
+.history-table th,.history-table td{font-size:16px;padding:16px 18px}
+.history-table th{font-size:15px;font-weight:700}
+.section-head h2{font-size:36px}
+.civ-card h3{font-size:25px}
+.civ-card-top p{font-size:14px}
+.civ-ability p{font-size:15px;line-height:1.55}
+.civ-status{font-size:13px}
+.civ-played{font-size:13px}
+.summary-card b{font-size:24px}
+.summary-card span{font-size:15px}
+.tab{font-size:18px}
+.civ-count{font-size:18px}
+@media(max-width:650px){.history-civ{font-size:14px!important}.history-civ img{width:28px;height:28px;margin-right:6px!important}.history-table th,.history-table td{font-size:14px;padding:12px 10px}.civ-card h3{font-size:23px}.civ-card-top p{font-size:13px}.civ-ability p{font-size:14px}.civ-portraits .civ-emblem,.civ-portraits .leader-portrait{width:42px;height:42px;flex-basis:42px}.tab{font-size:16px}.civ-count{font-size:15px}}
