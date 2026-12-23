@@ -27,7 +27,7 @@ function totalWonCountries(){return new Set(state.games.filter(g=>g.winner==="А
 function renderHistory(){
  const s=stats();(document.getElementById("history-summary")||(()=>{throw new Error("В index.html отсутствует элемент #history-summary");})()).innerHTML=s.map(x=>`<div class="summary-card"><b>${x.p}</b><span>Побед: ${x.wins}</span><span>Поражений: ${x.losses}</span></div>`).join("")+`<div class="summary-card"><b>Общий счёт</b><span>Всего игр: ${state.games.length}</span><span>Побед: ${totalWonCountries()}/34</span></div>`;
  const rows=[...state.games].sort((a,b)=>(Number(b.gameNo)||0)-(Number(a.gameNo)||0));
- (document.getElementById("history-list")||(()=>{throw new Error("В index.html отсутствует элемент #history-list");})()).innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?'<span class="winner-ai">ИИ</span>':g.winner?esc(g.winner):'<span class="winner-empty">—</span>'}</td></tr>`).join("");
+ (document.getElementById("history-list")||(()=>{throw new Error("В index.html отсутствует элемент #history-list");})()).innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?'<span class="winner-ai">Победа ИИ</span>':g.winner?('Победа '+(g.winner==="Арсюша"?"Арсюши":"Никитки")):'<span class="winner-empty">—</span>'}</td></tr>`).join("");
 }
 function render(){renderCivs();renderHistory();}
 $("#civ-search").addEventListener("input",renderCivs);$("#civ-filter").addEventListener("change",renderCivs);
