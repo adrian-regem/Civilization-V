@@ -16,4 +16,4 @@
 .civ-card{position:relative}
 
 /* Эмблемы цивилизаций и ссылки на уникальные элементы из XLSX. */
-.civ-emblem{object-fit:contain;padding:3px;background:#111820;border:1px solid var(--gold);border-radius:2px}.unique-chip{text-decoration:none}.unique-chip:hover{color:var(--gold)}
+.civ-emblem{display:block!important;object-fit:contain;width:48px;height:48px;flex:0 0 48px;padding:0;background:transparent;border:1px solid var(--gold);border-radius:2px}.unique-chip{text-decoration:none}.unique-chip:hover{color:var(--gold)}
