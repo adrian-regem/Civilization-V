@@ -27,7 +27,7 @@ function totalWonCountries(){return new Set(state.games.filter(g=>g.winner==="А
 function renderHistory(){
  const s=stats();(document.getElementById("history-summary")||(()=>{throw new Error("В index.html отсутствует элемент #history-summary");})()).innerHTML=s.map(x=>`<div class="summary-card"><b>${x.p}</b><span>Побед: ${x.wins}</span><span>Поражений: ${x.losses}</span></div>`).join("")+`<div class="summary-card"><b>Общий счёт</b><span>Всего игр: ${state.games.length}</span><span>Побед: ${totalWonCountries()}/34</span></div>`;
  const rows=[...state.games].sort((a,b)=>(Number(b.gameNo)||0)-(Number(a.gameNo)||0));
- (document.getElementById("history-list")||(()=>{throw new Error("В index.html отсутствует элемент #history-list");})()).innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?'<span class="winner-ai">Победа ИИ</span>':g.winner?('Победа '+(g.winner==="Арсюша"?"Арсюши":"Никитки")):'<span class="winner-empty">—</span>'}</td></tr>`).join("");
+ (document.getElementById("history-list")||(()=>{throw new Error("В index.html отсутствует элемент #history-list");})()).innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?'<span class="winner-ai">'+esc(g.winnerText)+'</span>':g.winner?esc(g.winnerText):'<span class="winner-empty">—</span>'}</td></tr>`).join("");
 }
 function render(){renderCivs();renderHistory();}
 $("#civ-search").addEventListener("input",renderCivs);$("#civ-filter").addEventListener("change",renderCivs);
@@ -58,9 +58,9 @@ async function init(){
   const cell=(r,i)=>String(r[i]??"").trim();
   state.games=partyRows.slice(partyHeader+1).filter(r=>cell(r,pi.game)!=="").map(r=>{
    const result=normalizeName(cell(r,pi.result));
-   const winner=["арсюша","арс","а"].includes(result)?"Арсюша":["никитка","никита","ник","н"].includes(result)?"Никитка":["ии","и.и.","компьютер","ии победа"].includes(result)?"ИИ":null;
+   const winner=result.startsWith("ар")?"Арсюша":result.startsWith("ник")?"Никитка":result.startsWith("ии")||result==="компьютер"?"ИИ":null;
    const arsName=cell(r,pi.ars),nikName=cell(r,pi.nik);
-   return{id:"imported-"+cell(r,pi.game),gameNo:Number(r[pi.game])||cell(r,pi.game),arsCiv:civByName.get(normalizeName(arsName))||slug(arsName),nikCiv:civByName.get(normalizeName(nikName))||slug(nikName),winner,note:""};
+   return{id:"imported-"+cell(r,pi.game),gameNo:Number(r[pi.game])||cell(r,pi.game),arsCiv:civByName.get(normalizeName(arsName))||slug(arsName),nikCiv:civByName.get(normalizeName(nikName))||slug(nikName),winner,winnerText:cell(r,pi.result),note:""};
   });
   render();
  }catch(e){const grid=$("#civilization-grid");if(grid)grid.innerHTML='<div class="empty-state">Не удалось загрузить данные: '+esc(e.message)+'</div>';console.error("Ошибка загрузки Civilization V:",e);}
