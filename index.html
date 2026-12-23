@@ -10,26 +10,18 @@
 <main class="shell">
 <nav class="tabs" aria-label="Разделы"><button class="tab active" data-tab="civilizations">Цивилизации</button><button class="tab" data-tab="history">Статистика</button></nav>
 <section class="panel active" id="panel-civilizations">
-<div class="toolbar"><input id="civ-search" type="search" placeholder="Поиск цивилизации или лидера" aria-label="Поиск"><select id="civ-filter" aria-label="Фильтр"><option value="all">Все цивилизации</option><option value="available">Доступные</option><option value="locked">Заблокированные</option></select></div>
+<div class="toolbar"><input id="civ-search" type="search" placeholder="Поиск цивилизации или лидера" aria-label="Поиск"><select id="civ-filter" aria-label="Фильтр"><option value="all">Все цивилизации</option><option value="available">Доступные</option><option value="locked">Недоступные</option></select></div>
 <div class="civ-grid" id="civilization-grid"></div>
 </section>
 <section class="panel" id="panel-history">
 <div class="history-summary" id="history-summary"></div>
-<div class="section-head"><h2>Статистика</h2><button class="primary-button" id="add-game">＋ Добавить партию</button></div>
-<h3 class="history-subtitle">История партий</h3><div class="history-table-wrap"><table class="history-table"><thead><tr><th>Дата</th><th>Цивилизация Арсюши</th><th>Цивилизация Никитки</th><th>Итог</th><th></th></tr></thead><tbody id="history-list"></tbody></table></div>
-<div id="history-empty" class="empty-state compact" hidden>Партий пока нет.</div>
+<div class="section-head"><h2>Статистика</h2></div>
+<h3 class="history-subtitle">История партий</h3><div class="history-table-wrap"><table class="history-table"><thead><tr><th>Игра</th><th>Цивилизация Арсюши</th><th>Цивилизация Никитки</th><th>Итог</th><th></th></tr></thead><tbody id="history-list"></tbody></table></div>
+
 </section>
 <footer>Civilization V · История партий Арсюши и Никитки</footer>
 </main>
-<dialog id="game-dialog"><form id="game-form">
-<div class="dialog-head"><h2>Добавить партию</h2><button class="icon-button" type="button" id="close-dialog" aria-label="Закрыть">×</button></div>
-<label>Дата партии<select name="dateMode"><option value="month">Указать месяц и год</option><option value="unknown">Неизвестно</option></select></label><label id="date-month-label">Месяц и год<input type="month" name="date"></label>
-<label>Цивилизация Арсюши<select name="arsCiv" id="ars-civ" required></select></label>
-<label>Цивилизация Никитки<select name="nikCiv" id="nik-civ" required></select></label>
-<label>Итог<select name="winner" required><option value="Арсюша">Победа Арсюши</option><option value="Никитка">Победа Никитки</option><option value="ИИ">Победа ИИ</option></select></label>
-<label>Заметка<textarea name="note" rows="3"></textarea></label><p class="form-error" id="game-error" role="alert"></p>
-<div class="dialog-actions"><button class="secondary-button" type="button" id="cancel-dialog">Отмена</button><button class="primary-button" type="submit">Сохранить</button></div>
-</form></dialog>
+
 <dialog id="unique-dialog"><div class="unique-dialog-content"><button class="icon-button" type="button" id="close-unique" aria-label="Закрыть">×</button><h2 id="unique-title"></h2><p id="unique-description"></p><small id="unique-kind"></small></div></dialog>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script type="module" src="assets/js/app.js"></script>
