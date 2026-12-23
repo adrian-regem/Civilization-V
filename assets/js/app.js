@@ -61,8 +61,9 @@ async function init(){
   const partyRows=await readWorkbook("./data/parties.xlsx");
   const partyHeader=partyRows.findIndex(r=>String(r[0]??"").trim().toLocaleLowerCase("ru")==="игра");
   if(partyHeader<0)throw new Error("Не найдена строка заголовков data/parties.xlsx.");
-  const ph=partyRows[partyHeader].map(v=>String(v??"").trim().toLocaleLowerCase("ru"));
-  const pc=name=>{const i=ph.indexOf(name);if(i<0)throw new Error("В parties.xlsx отсутствует столбец "+name);return i;};
+  const normalizeHeader=value=>String(value??"").normalize("NFKC").replace(/[\\s\\u00a0\\u200b\\ufeff]+/g,"").toLocaleLowerCase("ru");
+  const ph=partyRows[partyHeader].map(normalizeHeader);
+  const pc=name=>{const i=ph.indexOf(normalizeHeader(name));if(i<0)throw new Error("В parties.xlsx отсутствует столбец "+name+". Найдены заголовки: "+ph.join(", "));return i;};
   const pi={game:pc("игра"),ars:pc("цивилизация арсюши"),nik:pc("цивилизация никитки"),result:pc("победитель"),victory:pc("победа")};
   const cell=(r,i)=>String(r[i]??"").trim();
   state.games=partyRows.slice(partyHeader+1).filter(r=>cell(r,pi.game)!=="").map(r=>{
