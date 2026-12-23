@@ -3,12 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#11151c">
 <meta name="description" content="Справочник цивилизаций и история партий Civilization V.">
-<title>Civilization V</title><link rel="stylesheet" href="assets/css/styles.css">
+<title>Civilizations V - Tracker</title>
+<link rel="icon" type="image/png" href="data/civ/logo.png">
+<link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 <header class="topbar"><a class="brand" href="./"><span class="brand-mark">V</span><span>Civilization <b>V</b></span></a></header>
 <main class="shell">
-<nav class="tabs" aria-label="Разделы"><button class="tab active" data-tab="civilizations">Цивилизации</button><button class="tab" data-tab="history">Статистика</button></nav>
+<nav class="tabs" aria-label="Разделы"><div class="tab-links"><button class="tab active" data-tab="civilizations">Цивилизации</button><button class="tab" data-tab="history">Статистика</button></div><span class="civ-count" id="civ-count">0/34</span></nav>
 <section class="panel active" id="panel-civilizations">
 <div class="toolbar"><input id="civ-search" type="search" placeholder="Поиск цивилизации или лидера" aria-label="Поиск"><select id="civ-filter" aria-label="Фильтр"><option value="all">Все цивилизации</option><option value="available">Доступные</option><option value="locked">Недоступные</option></select></div>
 <div class="civ-grid" id="civilization-grid"></div>
@@ -24,5 +26,5 @@
 
 <dialog id="unique-dialog"><div class="unique-dialog-content"><button class="icon-button" type="button" id="close-unique" aria-label="Закрыть">×</button><h2 id="unique-title"></h2><p id="unique-description"></p><small id="unique-kind"></small></div></dialog>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
-<script type="module" src="assets/js/app.js?v=20261224-2"></script>
+<script type="module" src="assets/js/app.js?v=20261224-3"></script>
 </body></html>
