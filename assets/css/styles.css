@@ -14,3 +14,6 @@
 /* Всплывающая карточка уникального элемента находится вне потока документа. */
 .unique-detail{position:fixed!important;z-index:10000;width:min(340px,calc(100vw - 24px));max-height:min(280px,calc(100vh - 24px));overflow:auto;margin:0!important;padding:13px 15px;background:#111923;border:1px solid var(--gold);box-shadow:0 12px 38px #000b;border-radius:3px;pointer-events:auto}
 .civ-card{position:relative}
+
+/* Эмблемы цивилизаций и ссылки на уникальные элементы из XLSX. */
+.civ-emblem{display:block!important;object-fit:contain;width:48px;height:48px;flex:0 0 48px;padding:0;background:transparent;border:1px solid var(--gold);border-radius:2px}.unique-chip{text-decoration:none}.unique-chip:hover{color:var(--gold)}
