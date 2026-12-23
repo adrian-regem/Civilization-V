@@ -17,7 +17,7 @@ function renderCivs(){
  (document.getElementById("civilization-grid")||(()=>{throw new Error("В index.html отсутствует элемент #civilization-grid");})()).innerHTML=list.map(c=>{
   const iconName=(c.icon||"").trim();
   const candidates=[iconName,iconName?iconName+".webp":"",civImageAliases[c.nameRu],c.nameRu+".webp"].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i);
-  return '<article class="civ-card"><div class="civ-card-top"><img class="civ-emblem" src="./data/civ/'+encodeURIComponent(candidates[0])+'" data-candidates="'+esc(JSON.stringify(candidates))+'" data-index="0" alt="'+esc(c.nameRu)+'" loading="lazy" onerror="const a=JSON.parse(this.dataset.candidates);let i=Number(this.dataset.index)+1;if(i<a.length){this.dataset.index=i;this.src=\'./data/civ/\'+encodeURIComponent(a[i])}else{this.hidden=true}"><div><h3>'+esc(c.nameRu)+'</h3><p>'+esc(c.leaderRu)+'</p></div></div><div class="civ-ability"><p>'+esc(c.abilityText)+'</p></div><div class="civ-uniques">'+c.uniques.map((u,i)=>u.name?'<a class="unique-chip" data-kind="'+uniqueKind(c,i)+'" href="'+esc(u.url)+'" target="_blank" rel="noopener noreferrer">'+esc(u.name)+'</a>':"").join("")+'</div><div class="civ-status '+(locked(c.id)?"locked":"available")+'"><span>'+(locked(c.id)?"Недоступна":"Доступна")+'</span><span class="civ-played">Сыграно игр: '+playedCount(c.id)+'</span></div></article>';
+  return '<article class="civ-card"><div class="civ-card-top"><img class="civ-emblem" src="./data/civ/'+encodeURIComponent(candidates[0])+'" data-candidates="'+esc(JSON.stringify(candidates))+'" data-index="0" alt="'+esc(c.nameRu)+'" loading="lazy" onerror="const a=JSON.parse(this.dataset.candidates);let i=Number(this.dataset.index)+1;if(i<a.length){this.dataset.index=i;this.src=\'./data/civ/\'+encodeURIComponent(a[i])}else{this.hidden=true}"><div><h3>'+esc(c.nameRu)+'</h3><p>'+esc(c.leaderRu)+'</p></div></div><div class="civ-ability"><p>'+formatAbility(c.abilityText)+'</p></div><div class="civ-uniques">'+c.uniques.map((u,i)=>u.name?'<a class="unique-chip" data-kind="'+uniqueKind(c,i)+'" href="'+esc(u.url)+'" target="_blank" rel="noopener noreferrer">'+esc(u.name)+'</a>':"").join("")+'</div><div class="civ-status '+(locked(c.id)?"locked":"available")+'"><span>'+(locked(c.id)?"Недоступна":"Доступна")+'</span><span class="civ-played">Сыграно игр: '+playedCount(c.id)+'</span></div></article>';
  }).join("");
 }
 function playedCount(id){return state.games.filter(g=>g.arsCiv===id||g.nikCiv===id).length;}
@@ -27,8 +27,7 @@ function totalWonCountries(){return new Set(state.games.filter(g=>g.winner==="А
 function renderHistory(){
  const s=stats();(document.getElementById("history-summary")||(()=>{throw new Error("В index.html отсутствует элемент #history-summary");})()).innerHTML=s.map(x=>`<div class="summary-card"><b>${x.p}</b><span>Побед: ${x.wins}</span><span>Поражений: ${x.losses}</span></div>`).join("")+`<div class="summary-card"><b>Общий счёт</b><span>Всего игр: ${state.games.length}</span><span>Побед: ${totalWonCountries()}/34</span></div>`;
  const rows=[...state.games].sort((a,b)=>(Number(b.gameNo)||0)-(Number(a.gameNo)||0));
- (document.getElementById("history-list")||(()=>{throw new Error("В index.html отсутствует элемент #history-list");})()).innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?'<span class="winner-ai">Победа ИИ</span>':g.winner?'Победа '+esc(g.winner==="Арсюша"?"Арсюши":"Никитки"):'<span class="winner-empty">—</span>'}</td><td><button class="delete-game" data-id="${esc(g.id)}" aria-label="Удалить партию">×</button></td></tr>`).join("");
- document.querySelectorAll(".delete-game").forEach(b=>b.addEventListener("click",()=>{state.games=state.games.filter(g=>g.id!==b.dataset.id);render();}));
+ (document.getElementById("history-list")||(()=>{throw new Error("В index.html отсутствует элемент #history-list");})()).innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?'<span class="winner-ai">ИИ</span>':g.winner?esc(g.winner):'<span class="winner-empty">—</span>'}</td></tr>`).join("");
 }
 function render(){renderCivs();renderHistory();}
 $("#civ-search").addEventListener("input",renderCivs);$("#civ-filter").addEventListener("change",renderCivs);
@@ -55,11 +54,11 @@ async function init(){
   if(partyHeader<0)throw new Error("Не найдена строка заголовков data/parties.xlsx.");
   const ph=partyRows[partyHeader].map(v=>String(v??"").trim().toLocaleLowerCase("ru"));
   const pc=name=>{const i=ph.indexOf(name);if(i<0)throw new Error("В parties.xlsx отсутствует столбец "+name);return i;};
-  const pi={game:pc("игра"),ars:pc("цивилизация арсюши"),nik:pc("цивилизация никитки"),result:pc("итог")};
+  const pi={game:pc("игра"),ars:pc("цивилизация арсюши"),nik:pc("цивилизация никитки"),result:pc("победитель")};
   const cell=(r,i)=>String(r[i]??"").trim();
   state.games=partyRows.slice(partyHeader+1).filter(r=>cell(r,pi.game)!=="").map(r=>{
    const result=normalizeName(cell(r,pi.result));
-   const winner=result==="победа арсюшки"||result==="победа арсюши"?"Арсюша":result==="победа никитки"?"Никитка":result==="победа ии"?"ИИ":null;
+   const winner=["арсюша","арс","а"].includes(result)?"Арсюша":["никитка","никита","ник","н"].includes(result)?"Никитка":["ии","и.и.","компьютер","ии победа"].includes(result)?"ИИ":null;
    const arsName=cell(r,pi.ars),nikName=cell(r,pi.nik);
    return{id:"imported-"+cell(r,pi.game),gameNo:Number(r[pi.game])||cell(r,pi.game),arsCiv:civByName.get(normalizeName(arsName))||slug(arsName),nikCiv:civByName.get(normalizeName(nikName))||slug(nikName),winner,note:""};
   });
