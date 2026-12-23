@@ -9,13 +9,12 @@ function locked(id){return state.games.some(g=>(g.winner==="Арсюша"&&g.ars
 function normalizeName(s){return String(s??"").trim().toLocaleLowerCase("ru").normalize("NFKC").replace(/ё/g,"е");}
 const secondUniqueIsUnit=new Set(["Америка","Англия","Германия","Греция","Япония","Османы","Рим","Монголия","Испания","Дания","Корея","Карфаген","Гунны","Швеция","Византия","Шошоны","Венеция"]);
 function uniqueKind(c,index){return index===0||secondUniqueIsUnit.has(c.nameRu)?"unit":"building";}
-const civImageAliases={"Китай":"Китай.webp","Майя":"Майа.webp","Сонгай":"Сонгай.webp","Османы":"Турия.webp"};
+const civImageAliases={"Китай":"Китай.webp","Майя":"Майа.webp","Сонгай":"Сонгай.webp","Османы":"Турция.webp"};
 function formatAbility(value){const lines=String(value??"").replace(/\r\n?/g,"\n").split("\n");return lines.length?`<strong>${esc(lines[0])}</strong>${lines.length>1?"<br>"+lines.slice(1).map(esc).join("<br>"):""}`:"";}
 function imageTag(file,className,alt){
  const filename=String(file||"").trim();
  return filename?'<img class="'+className+'" src="./data/civ/'+encodeURIComponent(filename.endsWith(".webp")?filename:filename+".webp")+'" alt="'+esc(alt||"")+'" loading="lazy" onerror="this.hidden=true">':"";
 }
-const civImageAliases={"Китай":"Китай.webp","Майя":"Майа.webp","Сонгай":"Сонгай.webp","Османы":"Турция.webp"};
 function civImage(c){
  const candidates=[c.icon,civImageAliases[c.nameRu],c.nameRu+".webp"].filter(Boolean).map(x=>String(x).trim()).filter((x,i,a)=>a.indexOf(x)===i);
  if(!candidates.length)return "";
