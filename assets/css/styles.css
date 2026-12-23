@@ -17,3 +17,5 @@
 
 /* Эмблемы цивилизаций и ссылки на уникальные элементы из XLSX. */
 .civ-emblem{display:block!important;object-fit:contain;width:48px;height:48px;flex:0 0 48px;padding:0;background:transparent;border:0;border-radius:0}.unique-chip{text-decoration:none}.unique-chip:hover{color:var(--gold)}
+
+.civ-status{display:flex;align-items:center;justify-content:space-between;gap:12px}.civ-played{color:var(--muted);white-space:nowrap}
