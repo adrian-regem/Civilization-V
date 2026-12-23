@@ -15,7 +15,12 @@ function imageTag(file,className,alt){
  const filename=String(file||"").trim();
  return filename?'<img class="'+className+'" src="./data/civ/'+encodeURIComponent(filename.endsWith(".webp")?filename:filename+".webp")+'" alt="'+esc(alt||"")+'" loading="lazy" onerror="this.hidden=true">':"";
 }
-function civImage(c){const icon=(c.icon||"").trim();return imageTag(icon||c.nameRu+".webp","civ-emblem",c.nameRu);}
+const civImageAliases={"Китай":"Китай.webp","Майя":"Майа.webp","Сонгай":"Сонгай.webp","Османы":"Турция.webp"};
+function civImage(c){
+ const candidates=[c.icon,civImageAliases[c.nameRu],c.nameRu+".webp"].filter(Boolean).map(x=>String(x).trim()).filter((x,i,a)=>a.indexOf(x)===i);
+ if(!candidates.length)return "";
+ return '<img class="civ-emblem" src="./data/civ/'+encodeURIComponent(candidates[0].endsWith(".webp")?candidates[0]:candidates[0]+".webp")+'" data-candidates="'+esc(JSON.stringify(candidates))+'" data-index="0" alt="'+esc(c.nameRu)+'" loading="lazy" onerror="const a=JSON.parse(this.dataset.candidates);const i=Number(this.dataset.index)+1;if(i<a.length){this.dataset.index=i;this.src=\'./data/civ/\'+encodeURIComponent(a[i].endsWith(\'.webp\')?a[i]:a[i]+\'.webp\')}else{this.hidden=true}">';
+}
 function civImageById(id){const civ=state.civilizations.find(x=>x.id===id);return civ?civImage(civ):"";}
 function renderCivs(){
  const q=$("#civ-search").value.trim().toLocaleLowerCase("ru"),f=$("#civ-filter").value;
