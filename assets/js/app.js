@@ -30,7 +30,6 @@ function renderHistory(){
  document.querySelectorAll(".delete-game").forEach(b=>b.addEventListener("click",()=>{state.games=state.games.filter(g=>g.id!==b.dataset.id);render();}));
 }
 function render(){renderCivs();renderHistory();}
-function fillSelects(){for(const id of ["#ars-civ","#nik-civ"]){$(id).innerHTML=state.civilizations.map(c=>`<option value="${esc(c.id)}">${esc(c.nameRu)}</option>`).join("");}}
 $("#civ-search").addEventListener("input",renderCivs);$("#civ-filter").addEventListener("change",renderCivs);
 async function readWorkbook(path){
  const response=await fetch(path);
@@ -63,7 +62,7 @@ async function init(){
    const arsName=cell(r,pi.ars),nikName=cell(r,pi.nik);
    return{id:"imported-"+cell(r,pi.game),gameNo:Number(r[pi.game])||cell(r,pi.game),arsCiv:civByName.get(normalizeName(arsName))||slug(arsName),nikCiv:civByName.get(normalizeName(nikName))||slug(nikName),winner,note:""};
   });
-  fillSelects();render();
+  render();
  }catch(e){const grid=$("#civilization-grid");if(grid)grid.innerHTML='<div class="empty-state">Не удалось загрузить данные: '+esc(e.message)+'</div>';console.error("Ошибка загрузки Civilization V:",e);}
 }
 init();
