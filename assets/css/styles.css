@@ -4,12 +4,55 @@
 @media(max-width:650px){.topbar{padding:0 17px;height:62px}.sync-status{max-width:135px;text-align:right;font-size:10px}.shell{padding:0 17px}.hero{padding:45px 0 30px}.tabs{gap:17px;overflow:auto}.tab{white-space:nowrap;font-size:14px}.toolbar{flex-wrap:wrap}.toolbar input,.toolbar select{width:100%;flex:auto}.section-head{align-items:center}.section-head h2{font-size:29px}.stats-grid{grid-template-columns:1fr}.stat-numbers{grid-template-columns:repeat(2,1fr);row-gap:15px}.history-row{align-items:start}footer{gap:12px;flex-direction:column}}
 .civ-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.civ-card{background:linear-gradient(150deg,#222b36,#171e27 72%);border:1px solid var(--line);border-radius:3px;padding:17px;min-width:0}.civ-card-top{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)}.civ-monogram{width:42px;height:42px;display:grid;place-items:center;border:1px solid #9b8050;color:var(--gold);font:600 25px "Barlow Condensed";background:#c6a15c12}.civ-card h3{font:600 22px "Barlow Condensed";text-transform:uppercase;margin:0}.civ-card-top p{font-size:12px;color:var(--muted);margin:1px 0 0}.civ-ability{padding:14px 0 10px}.civ-ability small{color:var(--gold);font-size:9px;letter-spacing:1px}.civ-ability p{font-size:13px;line-height:1.5;margin:6px 0 0;color:#d4d2cc}.civ-uniques{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0 14px}.unique-chip{background:#303a46;border:1px solid #46515e;color:#e8e4da;border-radius:2px;padding:6px 8px;font:12px "PT Sans";cursor:pointer}.unique-chip:hover{border-color:var(--gold)}.civ-status{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:10px;border-top:1px solid var(--line);padding-top:11px}.available{color:var(--green)}.locked{color:var(--red)}.verification-note{display:block;color:#84909d;font-size:9px;line-height:1.4;margin-top:9px}.civ-stat-list{margin-top:18px;border-top:1px solid var(--line);padding-top:8px}.civ-stat-list p{display:flex;justify-content:space-between;gap:12px;font-size:12px;margin:8px 0;color:var(--muted)}.civ-stat-list b{color:var(--text);white-space:nowrap}
 @media(max-width:900px){.civ-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.civ-grid{grid-template-columns:1fr}.civ-card{padding:15px}}
+
 /* Обновлённая компоновка */
 .topbar{height:62px}.brand{font-size:23px}.shell{max-width:1240px}.tabs{margin-top:12px}.panel{padding:24px 0 50px}.section-head{align-items:center}.section-head h2{font:600 30px "Barlow Condensed";text-transform:uppercase;margin:0}.history-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 25px}.summary-card{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:14px 16px;background:var(--surface);border:1px solid var(--line)}.summary-card b{width:100%;font:600 20px "Barlow Condensed";color:var(--gold)}.summary-card span{font-size:13px;color:var(--muted)}.history-table-wrap{overflow-x:auto}.history-table{width:100%;border-collapse:collapse;background:var(--surface)}.history-table th,.history-table td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);font-size:13px}.history-table th{color:var(--gold);font-weight:400;white-space:nowrap}.winner{color:var(--green)}.delete-game{border:0;background:none;color:var(--red);font-size:22px;cursor:pointer}.civ-card{padding:16px}.civ-emblem{width:48px;height:48px;flex:none;display:grid;place-items:center;border:1px solid var(--gold);color:var(--gold);font:600 26px "Barlow Condensed";background:#c6a15c12}.civ-ability{min-height:78px}.civ-ability p{margin:0}.civ-uniques{margin:8px 0 12px}.civ-status{font-size:11px;border-top:1px solid var(--line);padding-top:10px}.civ-status.locked{color:var(--red)}.civ-status.available{color:var(--green)}.verification-note{display:none}.unique-chip{cursor:pointer}dialog{padding:0}dialog form,.unique-dialog-content{padding:24px;display:grid;gap:13px}.dialog-head{display:flex;align-items:center;justify-content:space-between}.dialog-head h2,.unique-dialog-content h2{font:600 27px "Barlow Condensed";margin:0;text-transform:uppercase}.unique-dialog-content{position:relative;min-width:min(440px,calc(100vw - 48px));padding:30px}.unique-dialog-content .icon-button{position:absolute;right:14px;top:10px}.unique-dialog-content p{line-height:1.6;margin:0}.unique-dialog-content small{color:var(--muted)}dialog label{display:grid;gap:5px;font-size:12px;color:var(--muted)}dialog input,dialog select,dialog textarea{width:100%}.dialog-actions{display:flex;justify-content:end;gap:8px}.empty-state{min-height:170px}@media(max-width:650px){.history-summary{grid-template-columns:1fr}.section-head{gap:10px}.history-table th,.history-table td{padding:10px;font-size:12px}.unique-dialog-content{min-width:0;width:calc(100vw - 50px)}}
+
 /* Шрифты и подсказки */
 :root{font-family:Arial,Helvetica,sans-serif}body,button,input,select,textarea{font-family:Arial,Helvetica,sans-serif}.brand,.tab,.section-head h2,.dialog-head h2,.civ-card h3,.summary-card b,.civ-emblem{font-family:Arial,Helvetica,sans-serif}.brand{font-weight:600;letter-spacing:.2px}.brand-mark{font-weight:700}.tab{font-weight:600;letter-spacing:.3px;text-transform:none}.section-head h2,.civ-card h3,.dialog-head h2{text-transform:none;font-weight:600}.unique-chip{display:inline-flex;align-items:center;gap:8px}.unique-chip::before{content:"";display:inline-block;width:17px;height:17px;flex:none;background-size:contain;background-position:center;background-repeat:no-repeat}.unique-chip[data-kind="unit"]::before{content:"⚔";font-size:15px;line-height:17px}.unique-chip[data-kind="building"]::before{content:"▥";font-size:17px;line-height:17px}.unique-detail{position:relative;flex-basis:100%;background:#101820;border:1px solid #8b754d;padding:11px 13px;margin:1px 0 6px;color:var(--text);box-shadow:0 7px 22px #0008;z-index:2}.unique-detail strong{font-size:13px;color:var(--gold)}.unique-detail p{font-size:12px;line-height:1.5;margin:5px 0 0}.form-error{color:var(--red);font-size:12px;margin:0}.history-table td:first-child{white-space:nowrap}
+
 /* Всплывающая карточка уникального элемента находится вне потока документа. */
 .unique-detail{position:fixed!important;z-index:10000;width:min(340px,calc(100vw - 24px));max-height:min(280px,calc(100vh - 24px));overflow:auto;margin:0!important;padding:13px 15px;background:#111923;border:1px solid var(--gold);box-shadow:0 12px 38px #000b;border-radius:3px;pointer-events:auto}
 .civ-card{position:relative}
-/* Логотип сайта в шапке */
-.brand-mark{display:block;width:38px;height:38px;object-fit:contain;border:0;padding:0;color:inherit;flex:0 0 38px}
+
+/* Эмблемы цивилизаций и ссылки на уникальные элементы из XLSX. */
+.civ-emblem{display:block!important;object-fit:contain;width:48px;height:48px;flex:0 0 48px;padding:0;background:transparent;border:0;border-radius:0}.unique-chip{text-decoration:none}.unique-chip:hover{color:var(--gold)}
+
+.civ-status{display:flex;align-items:center;justify-content:space-between;gap:12px}.civ-played{color:var(--muted);white-space:nowrap}
+
+.winner-ai{color:var(--red)}.winner-empty{color:var(--text)}
+
+/* Иконки цивилизаций, лидеров и уникальных элементов */
+.tabs{display:flex;align-items:center;justify-content:space-between;gap:20px}.tab-links{display:flex;gap:28px}.civ-count{color:var(--gold);font:600 16px Arial,Helvetica,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}.civ-card-top{gap:5px}.civ-emblem,.leader-portrait{width:48px;height:48px;flex:0 0 48px;object-fit:contain;display:block;border:0;background:transparent;padding:0}.leader-portrait{border-radius:3px}.unique-chip{gap:7px}.unique-icon{width:38px;height:38px;flex:0 0 38px;object-fit:contain;display:block}.unique-chip::before{display:none!important;content:none!important}.history-civ{white-space:nowrap}.history-civ img{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:9px}.history-civ span{vertical-align:middle}
+@media(max-width:650px){.tabs{gap:12px}.tab-links{gap:16px}.civ-count{font-size:14px}.civ-card-top{gap:8px}.civ-emblem,.leader-portrait{width:42px;height:42px;flex-basis:42px}.unique-icon{width:34px;height:34px;flex-basis:34px}.history-civ img{width:26px;height:26px;margin-right:6px}}
+
+
+/* Компоновка изображений и таблицы истории */
+.shell{max-width:none;width:100%;padding-left:28px;padding-right:28px}
+.civ-card-top{gap:12px}
+.civ-portraits{display:flex;align-items:center;gap:5px;flex:0 0 auto}
+.civ-portraits .civ-emblem,.civ-portraits .leader-portrait{margin:0}
+.history-civ img{display:block;vertical-align:initial;margin:0 auto 5px}
+.history-civ span{display:block;vertical-align:initial;text-align:left}
+@media(max-width:650px){.shell{padding-left:17px;padding-right:17px}.civ-card-top{gap:8px}.civ-portraits{gap:5px}}
+
+
+/* Финальная компоновка: эмблема рядом с названием, читаемый масштаб */
+.history-civ{white-space:nowrap!important;font-size:16px!important;vertical-align:middle}
+.history-civ img{display:inline-block!important;vertical-align:middle!important;width:34px;height:34px;margin:0 9px 0 0!important}
+.history-civ span{display:inline!important;vertical-align:middle!important;text-align:left}
+.civ-portraits{gap:5px!important}
+.civ-portraits .civ-emblem,.civ-portraits .leader-portrait{width:48px;height:48px;flex:0 0 48px}
+.history-table th,.history-table td{font-size:16px;padding:16px 18px}
+.history-table th{font-size:15px;font-weight:700}
+.section-head h2{font-size:36px}
+.civ-card h3{font-size:25px}
+.civ-card-top p{font-size:14px}
+.civ-ability p{font-size:15px;line-height:1.55}
+.civ-status{font-size:13px}
+.civ-played{font-size:13px}
+.summary-card b{font-size:24px}
+.summary-card span{font-size:15px}
+.tab{font-size:18px}
+.civ-count{font-size:18px}
+@media(max-width:650px){.history-civ{font-size:14px!important}.history-civ img{width:28px;height:28px;margin-right:6px!important}.history-table th,.history-table td{font-size:14px;padding:12px 10px}.civ-card h3{font-size:23px}.civ-card-top p{font-size:13px}.civ-ability p{font-size:14px}.civ-portraits .civ-emblem,.civ-portraits .leader-portrait{width:42px;height:42px;flex-basis:42px}.tab{font-size:16px}.civ-count{font-size:15px}}
