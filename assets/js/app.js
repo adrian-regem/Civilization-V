@@ -25,7 +25,7 @@ function totalWonCountries(){return new Set(state.games.filter(g=>g.winner==="А
 function renderHistory(){
  const s=stats();$("#history-summary").innerHTML=s.map(x=>`<div class="summary-card"><b>${x.p}</b><span>Побед: ${x.wins}</span><span>Поражений: ${x.losses}</span></div>`).join("")+`<div class="summary-card"><b>Общий счёт</b><span>Всего партий: ${state.games.length}</span><span>Побед: ${totalWonCountries()}/34</span></div>`;
  const rows=[...state.games].sort((a,b)=>(Number(b.gameNo)||0)-(Number(a.gameNo)||0));
- $("#history-list").innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?"Победа ИИ":"Победа "+esc(g.winner)}</td><td><button class="delete-game" data-id="${esc(g.id)}" aria-label="Удалить партию">×</button></td></tr>`).join("");
+ $("#history-list").innerHTML=rows.map(g=>`<tr><td>${esc(g.gameNo??"")}</td><td>${esc(name(g.arsCiv))}</td><td>${esc(name(g.nikCiv))}</td><td class="winner">${g.winner==="ИИ"?"Победа ИИ":g.winner?"Победа "+esc(g.winner):"—"}</td><td><button class="delete-game" data-id="${esc(g.id)}" aria-label="Удалить партию">×</button></td></tr>`).join("");
  $("#history-empty").hidden=rows.length>0;
  document.querySelectorAll(".delete-game").forEach(b=>b.addEventListener("click",()=>{state.games=state.games.filter(g=>g.id!==b.dataset.id);render();}));
 }
